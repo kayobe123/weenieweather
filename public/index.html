@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeenieWeather 🌭</title>
+  <meta name="description" content="Wasaga Beach weather, but make it cute. 🌭" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <div class="page today-page" id="todayPage">
+
+    <!-- Background weenie -->
+    <div class="bg-wrap">
+      <img src="/weenie.jpg" alt="cute dachshund" class="bg-dog" id="bgDog" />
+      <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Weather card -->
+    <div class="weather-card" id="weatherCard">
+      <div class="location">📍 Wasaga Beach, ON</div>
+      <div class="temp-row">
+        <span class="weather-emoji" id="weatherEmoji">⏳</span>
+        <span class="temp" id="tempDisplay">--°</span>
+      </div>
+      <div class="condition" id="conditionDisplay">Loading weather...</div>
+      <div class="feels-row">
+        <span class="feels-label">Feels like</span>
+        <span class="feels-temp" id="feelsDisplay">--°</span>
+      </div>
+      <div class="detail-row">
+        <span id="humidityDisplay">💧 --%</span>
+        <span id="windDisplay">💨 -- km/h</span>
+      </div>
+    </div>
+
+    <!-- Forecast button -->
+    <button class="forecast-btn" onclick="showForecast()">
+      🗓️ 14-Day Forecast
+    </button>
+
+  </div>
+
+  <!-- ===== FORECAST PAGE ===== -->
+  <div class="page forecast-page hidden" id="forecastPage">
+    <div class="forecast-header">
+      <button class="back-btn" onclick="showToday()">← Back</button>
+      <h2>14-Day Forecast 🌭</h2>
+      <div class="f-location">📍 Wasaga Beach, ON</div>
+    </div>
+    <div class="forecast-grid" id="forecastGrid">
+      <div class="loading-msg">Loading forecast... 🌭</div>
+    </div>
+  </div>
+
+  <script src="/weather.js"></script>
+</body>
+</html>
